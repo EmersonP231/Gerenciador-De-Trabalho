@@ -56,3 +56,4 @@ Licença
 Este projeto é de código aberto e gratuito. Use sob sua responsabilidade. Atribuído a Emerson Pinheiro.
 
 Desenvolvido por Emerson Pinheiro. Para dúvidas, entre em contato!
+
