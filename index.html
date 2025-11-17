@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Chefe-Funcionário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="watermark">Emerson Pinheiro</div>
+    <div id="home">
+        <h1>Sistema de Tarefas</h1>
+        <button onclick="showLogin()">Acesso Chefe</button>
+        <button onclick="showFuncionarioLogin()">Acesso Funcionário</button>
+    </div>
+
+    <div id="login" class="section hidden">
+        <h2>Login do Chefe</h2>
+        <form id="loginForm">
+            <label>Email: <input type="email" id="email" required></label>
+            <label>Senha: <input type="password" id="senha" required></label>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="loginError" class="error hidden">Credenciais inválidas!</p>
+    </div>
+
+    <div id="funcionarioLogin" class="section hidden">
+        <h2>Login do Funcionário</h2>
+        <form id="funcionarioLoginForm">
+            <label>ID (Email): <input type="email" id="funcionarioEmail" required></label>
+            <label>Senha: <input type="password" id="funcionarioSenha" required></label>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="funcionarioLoginError" class="error hidden">Credenciais inválidas!</p>
+        <button onclick="showFuncionarioRegister()">Registrar-se</button>
+    </div>
+
+    <div id="funcionarioRegister" class="section hidden">
+        <h2>Registro do Funcionário</h2>
+        <form id="funcionarioRegisterForm">
+            <label>ID (Email): <input type="email" id="registerEmail" required></label>
+            <label>Senha: <input type="password" id="registerSenha" required></label>
+            <button type="submit">Registrar</button>
+        </form>
+        <p id="registerError" class="error hidden">Email já registrado!</p>
+        <button onclick="showFuncionarioLogin()">Voltar ao Login</button>
+    </div>
+
+    <div id="chefe" class="section hidden">
+        <h2>Painel do Chefe</h2>
+        <button onclick="logout()">Logout</button>
+        <h3>Adicionar Tarefa</h3>
+        <form id="addTaskForm">
+            <label>Local: <input type="text" id="local" required></label>
+            <label>Tipo de Trabalho: <input type="text" id="tipoTrabalho" required></label>
+            <button type="submit">Adicionar Tarefa</button>
+        </form>
+        <h3>Tarefas</h3>
+        <div id="taskListChefe"></div>
+    </div>
+
+    <div id="funcionario" class="section hidden">
+        <h2>Painel do Funcionário</h2>
+        <button onclick="logoutFuncionario()">Logout</button>
+        <h3>Tarefas Pendentes</h3>
+        <div id="taskListFuncionario"></div>
+        <h3>Tarefas Enviadas</h3>
+        <div id="taskListEnviadas"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #e0f7fa; /* Azul tom suave para fundo */
+    color: #333;
+}
+
+#watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 72px;
+    color: rgba(0, 0, 0, 0.1); /* Preto semi-transparente */
+    z-index: -1; /* Atrás do conteúdo */
+    pointer-events: none; /* Não interfere com cliques */
+    user-select: none; /* Não selecionável */
+}
+
+#home {
+    text-align: center;
+}
+
+.section {
+    display: none;
+}
+
+.section:not(.hidden) {
+    display: block;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+    color: #6c757d; /* Cinza para labels */
+}
+
+input, textarea, button {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #6c757d; /* Cinza para bordas */
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #007bff; /* Azul chamativo para botões */
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3; /* Azul mais escuro no hover */
+}
+
+.task {
+    border: 1px solid #6c757d; /* Cinza para bordas */
+    padding: 15px;
+    margin: 10px 0;
+    background-color: #ffffff; /* Branco para contraste */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.task.completed {
+    background-color: #d4edda; /* Verde claro para concluídas */
+    border-color: #28a745;
+}
+
+img {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 5px;
+}
+
+.error {
+    color: #dc3545; /* Vermelho para erros */
+    font-weight: bold;
+}
+
+.edit-mode input {
+    width: 100%;
+    max-width: none;
+}
+
+button.edit, button.delete, button.save-edit, button.cancel-edit {
+    margin: 5px;
+    width: auto;
+    padding: 8px 12px;
+}
